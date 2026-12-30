@@ -1,0 +1,1 @@
+{"schema_version":1,"id":"RS-010","name":"Registry & Persistence Monitor","version":"0.1.0","core_requirement":"^0.1.0","enabled":true,"dependencies":[{"id":"RS-009","version_requirement":"^0.1.0"},{"id":"RS-005","version_requirement":"^0.1.0"}]}

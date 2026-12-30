@@ -1,0 +1,1 @@
+{"schema_version":1,"id":"RS-011","name":"Security Event Collector","version":"0.1.0","core_requirement":"^0.1.0","enabled":true,"dependencies":[{"id":"RS-010","version_requirement":"^0.1.0"},{"id":"RS-005","version_requirement":"^0.1.0"}]}

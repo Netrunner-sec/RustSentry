@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "RS-005",
+  "name": "Secure Storage Engine",
+  "version": "0.1.0",
+  "core_requirement": "^0.1.0",
+  "enabled": true,
+  "dependencies": [
+    {
+      "id": "RS-004",
+      "version_requirement": "^0.1.0"
+    }
+  ]
+}

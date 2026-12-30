@@ -1,0 +1,14 @@
+
+target/
+desktop/target/
+dist/
+*.log
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.db
+*.sqlite*
+*.backup-*
+*.stage-*

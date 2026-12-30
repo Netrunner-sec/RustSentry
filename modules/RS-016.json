@@ -1,0 +1,1 @@
+{"schema_version":1,"id":"RS-016","name":"Malware Detection Engine","version":"0.1.0","core_requirement":"^0.1.0","enabled":true,"dependencies":[{"id":"RS-005","version_requirement":"^0.1.0"},{"id":"RS-014","version_requirement":"^0.1.0"}]}

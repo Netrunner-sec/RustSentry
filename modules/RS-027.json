@@ -1,0 +1,1 @@
+{"schema_version":1,"id":"RS-027","name":"Identity & Access Management","version":"0.1.0","core_requirement":"^0.1.0","enabled":true,"dependencies":[{"id":"RS-005","version_requirement":"^0.1.0"}]}
