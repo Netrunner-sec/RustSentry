@@ -2,7 +2,8 @@
 # 🛡️ RustSentry
 
 ### Modular Endpoint Security & Threat Detection Platform
-
+[![Download](https://img.shields.io/badge/Download-Windows%20x64-blue?logo=windows)](https://github.com/Netrunner-sec/RustSentry/releases/download/v0.1.0-preview/RustSentry-Setup-v0.1.0-x64.exe)
+[![Release](https://img.shields.io/badge/Release-v0.1.0%20Preview-orange)](https://github.com/Netrunner-sec/RustSentry/releases/tag/v0.1.0-preview)
 ![Rust](https://img.shields.io/badge/Rust-Systems%20Programming-orange?logo=rust)
 ![Windows](https://img.shields.io/badge/Platform-Windows-blue?logo=windows)
 ![Tauri](https://img.shields.io/badge/Desktop-Tauri%202.x-24C8DB?logo=tauri)
